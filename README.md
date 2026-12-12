@@ -57,7 +57,8 @@ expense-anomaly-detector/
 │   ├── config.py              # Categories, merchants, and random seed
 │   ├── data_generator.py      # Sample expense data generator
 │   ├── features.py            # Category spend ratios and time features
-│   └── detector.py            # Isolation Forest model and Precision/Recall metrics
+│   └── detector.py            # Isolation Forest
+    └── evaluate.py            # Contamination threshold sensitivity benchmark model and Precision/Recall metrics
 ├── tests/
 │   ├── test_ingestion.py      # Pytest checks for row counts and valid amounts
 │   └── test_detector.py       # End-to-end Isolation Forest pipeline test
